@@ -1,0 +1,3 @@
+/index.html
+
+//TODO IMAGE BASE URL FOR PORTAL USERS

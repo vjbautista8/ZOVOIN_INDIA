@@ -1,0 +1,24 @@
+
+{
+    "data": {
+        "video_quality": "basic",
+        "status": "preparing",
+        "progress": {
+            "state": "ingesting",
+            "progress": 0
+        },
+        "playback_ids": [
+            {
+                "policy": "public",
+                "id": "d01VQVzgz6v5Ofjjlzhg8bwQkDI2VDElTpd61NboBJgw"
+            }
+        ],
+        "mp4_support": "none",
+        "max_resolution_tier": "1080p",
+        "master_access": "none",
+        "ingest_type": "on_demand_url",
+        "id": "HhautMUAEFsgRY3pXjVp7Kovyk6dbQ002dUBsvdUIGeE",
+        "encoding_tier": "baseline",
+        "created_at": "1753882723"
+    }
+}
